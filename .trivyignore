@@ -51,3 +51,7 @@ CVE-2026-116689 exp:2027-05-02
 # CVE-2026-140044 — busybox (HIGH). Not vulnerable.
 # See: UID2-8492
 CVE-2026-140044
+
+# CVE-2026-124747 — busybox (HIGH). Not vulnerable.
+# See: UID2-8628
+CVE-2026-124747 exp:2027-12-21
