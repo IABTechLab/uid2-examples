@@ -55,3 +55,7 @@ CVE-2026-140044
 # CVE-2026-124747 — busybox (HIGH). Not vulnerable.
 # See: UID2-8628
 CVE-2026-124747 exp:2027-12-21
+
+# CVE-2026-139876 — axios (HIGH). Not vulnerable.
+# See: UID2-8684
+CVE-2026-139876 exp:2027-12-24
